@@ -1,0 +1,4 @@
+ENCRYPT
+CAESAR
+0
+Same Text
