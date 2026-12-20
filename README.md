@@ -171,40 +171,6 @@ The result file will contain:
 Khoor, Zruog!
 ```
 
-## Screenshots
-
-Main Menu
-
-![Main Menu](screenshots/menu.png)
-
-Caesar Encryption and Decryption
-
-![Caesar](screenshots/caesar.png)
-
-Vigenère Encryption and Decryption
-
-![Vigenere](screenshots/vigenere.png)
-
-Atbash Cipher
-
-![Atbash](screenshots/atbash.png)
-
-Brute Force
-
-![Brute Force](screenshots/bruteforce.png)
-
-File Mode
-
-![File Mode](screenshots/file_mode.png)
-
-Invalid Keyword
-
-![Invalid Keyword](screenshots/invalid_key.png)
-
-Test Results
-
-![Tests](screenshots/tests.png)
-
 ## Tests
 
 I prepared 14 test cases to check whether the program works correctly.
